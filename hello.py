@@ -1,4 +1,9 @@
 
 print("Hello, GitHub!")
-print("My name is Harsh Raj.")
-print("I am learning Python and GitHub.")
+
+name = "Harsh Raj"
+goal = "Become a skilled software developer"
+
+print("My name is", name)
+print("My goal is to", goal)
+print("I am building my first Python project!")
